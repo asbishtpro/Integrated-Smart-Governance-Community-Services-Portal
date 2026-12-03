@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Government Schemes | Smart Governance Portal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">🏛️ <span>Integrated Smart Governance<br>&amp; Community Services Portal</span></a>
+    <button id="menuBtn" class="menu-btn" aria-label="Open menu">☰</button>
+    <nav id="mainNav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="schemes.html" class="active">Schemes</a></li>
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="index.html#events">Events</a></li>
+        <li><a href="index.html#jobs">Jobs</a></li>
+        <li><a href="index.html#volunteer">Volunteer</a></li>
+        <li><a href="index.html#awareness">Awareness</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <div class="schemes-layout">
+    <!-- Left side: category list -->
+    <aside class="sidebar">
+      <h3>Government Schemes</h3>
+      <ul id="categoryList">
+        <!-- Filled by script.js -->
+      </ul>
+    </aside>
+    <!-- Right side: search + scheme cards -->
+    <main class="schemes-main">
+      <div class="schemes-top">
+        <div>
+          <h2>Government Schemes</h2>
+          <p>Explore schemes and programs designed to support citizens and build a better future.</p>
+        </div>
+        <input type="text" id="schemeSearch" placeholder="Search schemes...">
+      </div>
+      <div class="grid scheme-grid" id="schemeGrid">
+        <!-- Filled by script.js -->
+      </div>
+      <p id="noResult" class="no-result">No schemes found. Try a different word or category.</p>
+    </main>
+  </div>
+  <footer>
+    <p>© 2026 Integrated Smart Governance Portal. All rights reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

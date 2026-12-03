@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Smart Governance Portal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">🏛️ <span>Integrated Smart Governance<br>&amp; Community Services Portal</span></a>
+    <button id="menuBtn" class="menu-btn" aria-label="Open menu">☰</button>
+    <nav id="mainNav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="schemes.html">Schemes</a></li>
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="index.html#events">Events</a></li>
+        <li><a href="index.html#jobs">Jobs</a></li>
+        <li><a href="index.html#volunteer">Volunteer</a></li>
+        <li><a href="index.html#awareness">Awareness</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section class="section contact-section">
+    <h2>Contact Us</h2>
+    <p class="section-sub">Have a question or suggestion? Send us a message.</p>
+    <form id="contactForm" class="contact-form" novalidate>
+      <label for="name">Name *</label>
+      <input type="text" id="name" placeholder="Your full name">
+      <span class="error" id="nameError"></span>
+      <label for="email">Email *</label>
+      <input type="email" id="email" placeholder="you@example.com">
+      <span class="error" id="emailError"></span>
+      <label for="message">Message *</label>
+      <textarea id="message" rows="5" placeholder="Write your message here"></textarea>
+      <span class="error" id="messageError"></span>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+    <!-- Module 5 (Data Retention): saved messages appear here -->
+    <div class="saved-box">
+      <h3>Saved Messages <small>(stored in this browser only)</small></h3>
+      <ul id="savedList"></ul>
+      <button type="button" id="clearBtn" class="btn btn-light">Clear Saved Messages</button>
+    </div>
+  </section>
+  <footer>
+    <p>© 2026 Integrated Smart Governance Portal. All rights reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

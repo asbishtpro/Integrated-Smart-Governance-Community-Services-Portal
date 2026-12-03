@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Integrated Smart Governance &amp; Community Services Portal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- ===== HEADER / NAVIGATION ===== -->
+  <header>
+    <a href="index.html" class="logo">🏛️ <span>Integrated Smart Governance<br>&amp; Community Services Portal</span></a>
+    <button id="menuBtn" class="menu-btn" aria-label="Open menu">☰</button>
+    <nav id="mainNav">
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="schemes.html">Schemes</a></li>
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="index.html#events">Events</a></li>
+        <li><a href="index.html#jobs">Jobs</a></li>
+        <li><a href="index.html#volunteer">Volunteer</a></li>
+        <li><a href="index.html#awareness">Awareness</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>One Portal for a Stronger, Inclusive Community</h1>
+      <p>Access government services, schemes, jobs, events, volunteering opportunities and more — all in one place.</p>
+      <!-- This form sends the search word to schemes.html -->
+      <form class="search-bar" action="schemes.html" method="get">
+        <input type="text" name="q" placeholder="Search for schemes, services, events, jobs...">
+        <button type="submit">Search</button>
+      </form>
+      <p class="tagline">Better Access &nbsp;|&nbsp; Greater Participation &nbsp;|&nbsp; Stronger Communities</p>
+    </div>
+  </section>
+  <!-- ===== QUICK CATEGORY CARDS ===== -->
+  <section class="section">
+    <div class="grid" id="categoryGrid">
+      <!-- These cards are filled by script.js using a loop -->
+    </div>
+  </section>
+  <!-- ===== SERVICES ===== -->
+  <section class="section alt" id="services">
+    <h2>Public Services</h2>
+    <p class="section-sub">Apply, pay and get support online.</p>
+    <div class="grid">
+      <div class="card"><h3>Certificates</h3><p>Apply for birth, income and residence certificates.</p></div>
+      <div class="card"><h3>Bill Payment</h3><p>Pay water, electricity and property tax bills.</p></div>
+      <div class="card"><h3>Grievance Support</h3><p>Report a problem and track its status.</p></div>
+      <div class="card"><h3>Document Help</h3><p>Find the documents needed for each service.</p></div>
+    </div>
+  </section>
+  <!-- ===== EVENTS ===== -->
+  <section class="section" id="events">
+    <h2>Community Events</h2>
+    <p class="section-sub">Join and participate in your neighbourhood.</p>
+    <div class="grid">
+      <div class="card"><span class="tag">12 Dec</span><h3>Health Check-up Camp</h3><p>Free check-ups at the community hall.</p></div>
+      <div class="card"><span class="tag">18 Dec</span><h3>Skill Development Workshop</h3><p>Learn computer basics and resume writing.</p></div>
+      <div class="card"><span class="tag">26 Dec</span><h3>Clean Neighbourhood Drive</h3><p>Join residents to clean local parks.</p></div>
+    </div>
+  </section>
+  <!-- ===== JOBS ===== -->
+  <section class="section alt" id="jobs">
+    <h2>Employment Resources</h2>
+    <p class="section-sub">Find jobs and skill programs.</p>
+    <div class="grid">
+      <div class="card"><h3>Job Listings</h3><p>Government and private openings near you.</p></div>
+      <div class="card"><h3>Skill Programs</h3><p>Free training courses for young people.</p></div>
+      <div class="card"><h3>Self-Employment</h3><p>Loans and support for small businesses.</p></div>
+    </div>
+  </section>
+  <!-- ===== VOLUNTEER ===== -->
+  <section class="section" id="volunteer">
+    <h2>Volunteer Opportunities</h2>
+    <p class="section-sub">Give back to society.</p>
+    <div class="grid">
+      <div class="card"><h3>Teach a Class</h3><p>Help children with reading and maths.</p></div>
+      <div class="card"><h3>Help Senior Citizens</h3><p>Assist with forms and online services.</p></div>
+      <div class="card"><h3>Green Drives</h3><p>Plant trees and keep your area clean.</p></div>
+    </div>
+  </section>
+  <!-- ===== LEGAL AWARENESS ===== -->
+  <section class="section alt" id="awareness">
+    <h2>Legal Awareness</h2>
+    <p class="section-sub">Know your rights.</p>
+    <div class="grid">
+      <div class="card"><h3>Right to Information</h3><p>Ask any public office for information.</p></div>
+      <div class="card"><h3>Consumer Rights</h3><p>What to do about unfair sellers.</p></div>
+      <div class="card"><h3>Women &amp; Child Safety</h3><p>Laws and helplines that protect you.</p></div>
+    </div>
+  </section>
+  <!-- ===== ABOUT ===== -->
+  <section class="section" id="about">
+    <h2>About the Portal</h2>
+    <p class="about-text">Information about government services, schemes, jobs and community activities is often spread across many websites. This portal brings it together in one simple, mobile-friendly place so that citizens, students, job seekers, volunteers and community groups can find reliable information quickly. It supports the UN Sustainable Development Goals 1, 4, 5, 8, 9, 10, 11, 16 and 17.</p>
+  </section>
+  <footer>
+    <p>© 2026 Integrated Smart Governance Portal. All rights reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
